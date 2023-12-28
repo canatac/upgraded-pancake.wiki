@@ -1,0 +1,1 @@
+Paris-based Fullstack Developer providing real-time OpenSSL insights, developer-friendly APIs, secure collaboration, comprehensive SSL/TLS oversight, and customized notifications.
