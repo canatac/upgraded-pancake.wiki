@@ -10,5 +10,6 @@ The challenge is to depend on cloud only :
 - Github Codespace for code editing
 - Github Copilot for AI assistance
 - Github Page for promotional static web site
-- AWS as the storage, email service provider
+- AWS EC2, for hosting API Server
+- AWS SES : Simple Email Service, used to send temporary code and a subscription confirmation email
 - Docker Hub as the container repository provider
