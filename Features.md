@@ -3,3 +3,6 @@
 - Manage your list of stakeholders in this domain : contact list, notification recipient list
 - Massive import
 - Csv export
+- Subscription/Unsubscription
+- API Key creation/deletion
+- Usage data
